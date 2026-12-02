@@ -1,0 +1,48 @@
+/* ==========================================================================
+   Umar Clothing — Design Tokens
+   Editorial palette: Warm White, Graphite, Stone, Muted Forest, Warm Taupe
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --bg-warm-white: #F8F7F4;
+  --bg-stone: #E7E4DE;
+  --bg-stone-soft: #EFECE7;
+  --bg-card: #FFFFFF;
+  --ink-graphite: #20211F;
+  --ink-charcoal: #363734;
+  --ink-muted: #62605A;
+  --ink-subtle: #8A867D;
+  --accent-forest: #526352;
+  --accent-forest-deep: #3E4C3E;
+  --accent-forest-tint: rgba(82, 99, 82, 0.11);
+  --accent-taupe: #A58E77;
+  --accent-taupe-tint: rgba(165, 142, 119, 0.16);
+  --status-rust: #9E4E3B;
+
+  /* Borders & Elevation */
+  --rule-hairline: rgba(32, 33, 31, 0.11);
+  --rule-strong: rgba(32, 33, 31, 0.22);
+  --shadow-soft: 0 12px 32px rgba(32, 33, 31, 0.06);
+  --shadow-modal: 0 28px 72px rgba(20, 21, 19, 0.18);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Layout Metrics */
+  --header-h: 64px;
+  --container-max: 1520px;
+  --gutter: clamp(16px, 2.4vw, 36px);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umar Clothing — Winter Runway '26 | Curated Pakistani Menswear</title>
+  <meta name="description" content="Winter, Worn Your Way. Six coordinated men's winter looks curated in Pakistan across Outfitters, Breakout, Cougar, Diners, Cambridge, and Levi's in PKR.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Umar Clothing — Winter Runway '26">
+  <meta property="og:description" content="Six ways to layer. Explore interactive Pakistani winter menswear looks with verified PKR pricing and brand attribution.">
+  <meta property="og:image" content="assets/models/look-02-city-commute.png">
+  <meta name="theme-color" content="#F8F7F4">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Preload only the initial active runway model -->
+  <link rel="preload" as="image" href="assets/models/look-01-cold-morning.webp" type="image/webp">
+
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/modals.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Umar Clothing",
+    "description": "Independent curated Pakistani men's winter fashion storefront presenting verified third-party winter menswear listings in PKR."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#runway-main">Skip to Winter Runway</a>
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Custom editorial cursor affordance (desktop fine pointer only) -->
+  <div id="runway-cursor" class="runway-cursor" aria-hidden="true">
+    <span class="runway-cursor__dot"></span>
+    <span class="runway-cursor__label">Drag</span>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <div class="site-header__brand-group">
+        <a href="#top" class="wordmark" aria-label="Umar Clothing Home">
+          <span class="wordmark__primary">UMAR</span>
+          <span class="wordmark__slash" aria-hidden="true">/</span>
+          <span class="wordmark__secondary">CLOTHING</span>
+        </a>
+        <span class="season-pill">Winter Runway '26 · PK</span>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link" data-action="open-catalog" data-filter="all">Shop Winter</button>
+        <button type="button" class="nav-link" data-action="explore-active">Explore Looks</button>
+        <button type="button" class="nav-link" data-action="open-catalog" data-filter="Jackets">Jackets</button>
+        <button type="button" class="nav-link" data-action="open-catalog" data-filter="Hoodies">Hoodies</button>
+        <button type="button" class="nav-link" data-action="open-info" data-tab="about">About</button>
+      </nav>
+
+      <div class="site-header__actions">
+        <button type="button" class="icon-action" id="btn-search-open" aria-label="Search winter catalog" title="Search catalog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <path d="m20 20-3.8-3.8"></path>
+          </svg>
+          <span class="icon-action__text">Search</span>
+        </button>
+
+        <button type="button" class="cart-trigger" id="btn-cart-open" aria-label="Open shopping bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l-1 12H7L6 8Z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span>Bag</span>
+          <span class="cart-badge" id="header-cart-count">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="btn-mobile-menu" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+    <div class="mobile-nav-drawer__panel">
+      <div class="mobile-nav-drawer__head">
+        <span class="season-pill">Winter Runway '26</span>
+        <button type="button" class="close-btn" id="btn-mobile-menu-close" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <div class="mobile-nav-drawer__links">
+        <button type="button" class="mobile-nav-link" data-action="open-catalog" data-filter="all">Shop Winter</button>
+        <button type="button" class="mobile-nav-link" data-action="explore-active">Explore Looks</button>
+        <button type="button" class="mobile-nav-link" data-action="open-catalog" data-filter="Jackets">Jackets</button>
+        <button type="button" class="mobile-nav-link" data-action="open-catalog" data-filter="Hoodies">Hoodies</button>
+        <button type="button" class="mobile-nav-link" data-action="open-catalog" data-filter="Knitwear">Knitwear</button>
+        <button type="button" class="mobile-nav-link" data-action="open-catalog" data-filter="Trousers">Trousers &amp; Denim</button>
+        <button type="button" class="mobile-nav-link" data-action="open-info" data-tab="about">About &amp; Policies</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Runway Experience -->
+  <main id="runway-main" class="runway-shell">
+    <!-- Subtle editorial vertical season index -->
+    <aside class="editorial-rail-mark" aria-hidden="true">
+      <span>PK WINTER EDITION</span>
+      <span class="editorial-rail-mark__rule"></span>
+      <span>SIX WAYS TO LAYER</span>
+    </aside>
+
+    <!-- Editorial Title Band -->
+    <section class="hero-intro" aria-label="Collection headline">
+      <div class="hero-intro__left">
+        <p class="hero-eyebrow">Curated Pakistani Menswear · Authentic PKR Listings</p>
+        <h1 class="hero-title">Winter, Worn <em>Your Way.</em></h1>
+      </div>
+      <div class="hero-intro__right">
+        <p class="hero-subtitle">Six ways to layer. Find the pieces that fit your everyday.</p>
+        <div class="hero-meta-row">
+          <span class="meta-chip" id="hero-active-counter">Look 01 / 06</span>
+          <span class="meta-chip meta-chip--muted" id="hero-active-climate">4°C – 11°C · Dawn Layering</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 2-Column Split: Runway Depth Carousel + Shop This Look Rail -->
+    <section class="runway-workspace" aria-label="Interactive winter look runway">
+      <!-- Left / Center Stage -->
+      <div class="runway-stage-col">
+        <div class="runway-stage" id="runway-stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Six Winter Menswear Looks">
+          <!-- Subtle ambient light sweep & stone runway floor -->
+          <div class="runway-floor-glow" aria-hidden="true"></div>
+          <div class="runway-light-sweep" id="runway-light-sweep" aria-hidden="true"></div>
+
+          <!-- Depth-ring bodies injected & animated by physics engine -->
+          <div class="runway-bodies" id="runway-bodies"></div>
+
+          <!-- Dedicated crisp active hero overlay (revealed invisibly once spring settles) -->
+          <div class="runway-hero-settled" id="runway-hero-settled" aria-hidden="true">
+            <img id="runway-hero-img" alt="" decoding="async">
+          </div>
+
+          <!-- Active Look Interactive Trigger Pill -->
+          <button type="button" class="stage-inspect-pill" id="btn-explore-outfit" aria-label="Explore active outfit garment pins">
+            <span class="stage-inspect-pill__dot"></span>
+            <span>Explore Outfit</span>
+            <span class="stage-inspect-pill__count" id="inspect-pin-count">4 Pins</span>
+          </button>
+        </div>
+
+        <!-- Runway Navigation & 01–06 Progress Ticks -->
+        <div class="runway-controls" aria-label="Runway playback and look selector">
+          <div class="runway-arrows">
+            <button type="button" class="ctrl-btn" id="btn-prev-look" aria-label="Previous look">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="ctrl-btn" id="btn-toggle-play" aria-label="Pause autoplay" aria-pressed="false">
+              <svg id="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+              <svg id="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" hidden aria-hidden="true"><path d="M7 5.5v13l11-6.5-11-6.5Z"/></svg>
+            </button>
+            <button type="button" class="ctrl-btn" id="btn-next-look" aria-label="Next look">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+
+          <div class="runway-ticks" id="runway-ticks" role="tablist" aria-label="Select look 01 to 06">
+            <!-- Populated dynamically: 01..06 with 5000ms SVG/bar progress -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Coordinated Product Rail (Desktop) / Bottom Dockable Sheet (Mobile/Tablet) -->
+      <aside class="look-rail" id="look-rail" aria-label="Shop This Look">
+        <div class="look-rail__mobile-handle" id="mobile-rail-toggle" role="button" tabindex="0" aria-expanded="false" aria-controls="look-rail-body">
+          <div class="look-rail__drag-pill" aria-hidden="true"></div>
+          <div class="look-rail__mobile-bar">
+            <div>
+              <span class="rail-kicker" id="mobile-rail-kicker">LOOK 01 · COLD MORNING</span>
+              <strong class="rail-mobile-sub" id="mobile-rail-summary">4 Pieces · PKR 37,578</strong>
+            </div>
+            <span class="rail-expand-cta" id="mobile-rail-cta-label">Shop Look ↑</span>
+          </div>
+        </div>
+
+        <div class="look-rail__head">
+          <div class="look-rail__head-top">
+            <span class="rail-kicker" id="rail-look-index">LOOK 01 / 06</span>
+            <button type="button" class="rail-explore-link" id="btn-rail-explore">Explore Outfit</button>
+          </div>
+          <h2 class="rail-title" id="rail-look-name">Cold Morning</h2>
+          <p class="rail-tagline" id="rail-look-tagline">Heavyweight cream fleece layered under matte baffle insulation and relaxed drape.</p>
+        </div>
+
+        <div class="look-rail__body" id="look-rail-body">
+          <div class="rail-products" id="rail-products">
+            <!-- Coordinated 4 garment cards rendered here -->
+          </div>
+        </div>
+
+        <div class="look-rail__foot">
+          <div class="rail-subtotal-row">
+            <div>
+              <span class="rail-subtotal-label">Complete Look Subtotal</span>
+              <span class="rail-subtotal-note" id="rail-items-count">4 verified pieces</span>
+            </div>
+            <strong class="rail-subtotal-value" id="rail-subtotal">PKR 37,578</strong>
+          </div>
+          <button type="button" class="btn-complete-look" id="btn-complete-look">
+            <span>Complete This Look</span>
+            <span class="btn-complete-look__sub" id="btn-complete-look-sub">Add 4 Pieces</span>
+          </button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Curated Collection Explorer Band (Quick Category & Brand Strip) -->
+    <section class="curated-band" aria-label="Browse curated winter wardrobe">
+      <div class="curated-band__head">
+        <div>
+          <p class="hero-eyebrow">Curated Wardrobe Index</p>
+          <h2 class="section-heading">All 24 Verified Winter Pieces</h2>
+        </div>
+        <div class="brand-strip" aria-label="Featured Pakistani retail brands">
+          <button type="button" class="brand-chip is-active" data-brand="all">All Brands</button>
+          <button type="button" class="brand-chip" data-brand="Outfitters">Outfitters</button>
+          <button type="button" class="brand-chip" data-brand="Breakout">Breakout</button>
+          <button type="button" class="brand-chip" data-brand="Cougar">Cougar</button>
+          <button type="button" class="brand-chip" data-brand="Diners">Diners</button>
+          <button type="button" class="brand-chip" data-brand="Cambridge">Cambridge</button>
+          <button type="button" class="brand-chip" data-brand="Levi's (via AK Galleria)">Levi's</button>
+        </div>
+      </div>
+
+      <div class="category-tabs" id="band-category-tabs" role="tablist" aria-label="Filter by garment category">
+        <button type="button" class="cat-tab is-active" data-cat="all">All Pieces</button>
+        <button type="button" class="cat-tab" data-cat="Jackets">Jackets &amp; Puffers</button>
+        <button type="button" class="cat-tab" data-cat="Hoodies">Hoodies &amp; Sweatshirts</button>
+        <button type="button" class="cat-tab" data-cat="Knitwear">Knitwear &amp; Base Layers</button>
+        <button type="button" class="cat-tab" data-cat="Trousers">Trousers, Chinos &amp; Denim</button>
+        <button type="button" class="cat-tab" data-cat="Footwear">Footwear</button>
+        <button type="button" class="cat-tab" data-cat="Accessories">Accessories</button>
+      </div>
+
+      <div class="catalog-grid" id="catalog-grid">
+        <!-- Populated dynamically with all 24 verified items -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer-brand-col">
+        <div class="wordmark wordmark--footer">
+          <span class="wordmark__primary">UMAR</span>
+          <span class="wordmark__slash" aria-hidden="true">/</span>
+          <span class="wordmark__secondary">CLOTHING</span>
+        </div>
+        <p class="footer-lead">An independent Pakistani men's winter fashion curation studio. Built for real layering across Islamabad, Lahore, Karachi, and northern cold-weather routes.</p>
+        <p class="footer-disclaimer"><strong>Independent Curator Notice:</strong> Umar Clothing is not an official outlet, subsidiary, or authorised partner of Outfitters, Breakout, Cougar, Diners, Cambridge, or Levi's / AK Galleria unless documented. All third-party brand names and links identify authentic publicly listed items verified on 2026-12-02 and do not imply sponsorship or endorsement.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <button type="button" class="footer-link" data-action="open-catalog" data-filter="Jackets">Outerwear &amp; Puffers</button>
+          <button type="button" class="footer-link" data-action="open-catalog" data-filter="Hoodies">Hoodies &amp; Fleece</button>
+          <button type="button" class="footer-link" data-action="open-catalog" data-filter="Knitwear">Knitwear &amp; Sweaters</button>
+          <button type="button" class="footer-link" data-action="open-catalog" data-filter="Trousers">Trousers &amp; Levi's Denim</button>
+          <button type="button" class="footer-link" data-action="open-catalog" data-filter="Footwear">Winter Footwear</button>
+        </div>
+        <div class="footer-col">
+          <h3>Customer Care (PK)</h3>
+          <button type="button" class="footer-link" data-action="open-info" data-tab="shipping">Shipping &amp; Delivery</button>
+          <button type="button" class="footer-link" data-action="open-info" data-tab="returns">Returns &amp; Exchanges</button>
+          <button type="button" class="footer-link" data-action="open-info" data-tab="faq">Sizing &amp; Layering FAQ</button>
+          <button type="button" class="footer-link" data-action="open-info" data-tab="contact">Contact Studio</button>
+        </div>
+        <div class="footer-col">
+          <h3>Transparency</h3>
+          <button type="button" class="footer-link" data-action="open-info" data-tab="about">About Umar Clothing</button>
+          <button type="button" class="footer-link" data-action="open-info" data-tab="privacy">Privacy Policy</button>
+          <button type="button" class="footer-link" data-action="open-info" data-tab="terms">Terms &amp; Attribution</button>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 Umar Clothing · Curated Menswear Edit · Prices in PKR</span>
+      <span>Demo Cart Mode · Direct Brand Checkout Links Verified 2026-12-02</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Explore Outfit Modal (Numbered Garment Hotspots) -->
+  <div class="modal-backdrop" id="explore-modal" role="dialog" aria-modal="true" aria-labelledby="explore-modal-title" hidden>
+    <div class="modal-card modal-card--explore">
+      <button type="button" class="modal-close" id="btn-explore-close" aria-label="Close Explore Outfit popup">&times;</button>
+      <div class="explore-layout">
+        <div class="explore-stage">
+          <div class="explore-stage__header">
+            <span class="rail-kicker" id="explore-look-kicker">LOOK 01 · COLD MORNING</span>
+            <p class="explore-stage__hint">Select any numbered garment pin to inspect fit, fabric &amp; verified sizing</p>
+          </div>
+          <div class="explore-figure-wrap" id="explore-figure-wrap">
+            <div class="explore-figure-box">
+              <img id="explore-model-img" alt="">
+              <div class="explore-pins" id="explore-pins"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="explore-detail-col">
+          <h2 class="modal-heading" id="explore-modal-title">Explore Outfit</h2>
+          <div class="explore-pin-tabs" id="explore-pin-tabs"></div>
+          <div class="explore-active-product" id="explore-active-product"></div>
+          <div class="explore-footer">
+            <button type="button" class="btn-complete-look" id="btn-explore-add-all">Complete This Look</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" hidden>
+    <div class="modal-card modal-card--product">
+      <button type="button" class="modal-close" id="btn-product-close" aria-label="Close product details">&times;</button>
+      <div id="product-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Shop Winter / Search & Filter Catalog Modal -->
+  <div class="modal-backdrop" id="catalog-modal" role="dialog" aria-modal="true" aria-labelledby="catalog-modal-title" hidden>
+    <div class="modal-card modal-card--catalog">
+      <div class="catalog-modal__top">
+        <div>
+          <span class="rail-kicker">UMAR CLOTHING · WINTER INDEX</span>
+          <h2 class="modal-heading" id="catalog-modal-title">Shop Winter Collection</h2>
+        </div>
+        <button type="button" class="modal-close" id="btn-catalog-close" aria-label="Close catalog modal">&times;</button>
+      </div>
+      <div class="catalog-modal__controls">
+        <label class="search-field" for="catalog-search-input">
+          <span class="sr-only">Search products by title, brand, or fabric</span>
+          <input type="search" id="catalog-search-input" placeholder="Search puffer, wool, Levi's, Outfitters, Breakout...">
+        </label>
+        <select id="catalog-category-select" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+          <option value="Jackets">Jackets &amp; Puffers</option>
+          <option value="Hoodies">Hoodies &amp; Sweatshirts</option>
+          <option value="Knitwear">Knitwear &amp; Base Layers</option>
+          <option value="Trousers">Trousers, Chinos &amp; Denim</option>
+          <option value="Footwear">Footwear</option>
+          <option value="Accessories">Accessories</option>
+        </select>
+        <select id="catalog-brand-select" aria-label="Filter by brand">
+          <option value="all">All Brands</option>
+          <option value="Outfitters">Outfitters</option>
+          <option value="Breakout">Breakout</option>
+          <option value="Cougar">Cougar</option>
+          <option value="Diners">Diners</option>
+          <option value="Cambridge">Cambridge</option>
+          <option value="Levi's (via AK Galleria)">Levi's (via AK Galleria)</option>
+        </select>
+        <select id="catalog-sort-select" aria-label="Sort products">
+          <option value="look">Featured by Look</option>
+          <option value="price-asc">Price: Low to High (PKR)</option>
+          <option value="price-desc">Price: High to Low (PKR)</option>
+        </select>
+      </div>
+      <div class="catalog-modal__grid" id="catalog-modal-grid"></div>
+    </div>
+  </div>
+
+  <!-- About / Shipping / Returns / FAQ / Policies Modal -->
+  <div class="modal-backdrop" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title" hidden>
+    <div class="modal-card modal-card--info">
+      <div class="info-modal__top">
+        <h2 class="modal-heading" id="info-modal-title">About Umar Clothing</h2>
+        <button type="button" class="modal-close" id="btn-info-close" aria-label="Close information dialog">&times;</button>
+      </div>
+      <div class="info-tabs" id="info-tabs" role="tablist">
+        <button type="button" class="info-tab is-active" data-tab="about">About</button>
+        <button type="button" class="info-tab" data-tab="shipping">Shipping</button>
+        <button type="button" class="info-tab" data-tab="returns">Returns</button>
+        <button type="button" class="info-tab" data-tab="faq">FAQ</button>
+        <button type="button" class="info-tab" data-tab="privacy">Privacy</button>
+        <button type="button" class="info-tab" data-tab="terms">Terms</button>
+        <button type="button" class="info-tab" data-tab="contact">Contact</button>
+      </div>
+      <div class="info-body" id="info-body"></div>
+    </div>
+  </div>
+
+  <!-- Mobile Variant / Size Picker Bottom Sheet -->
+  <div class="sheet-backdrop" id="size-sheet" role="dialog" aria-modal="true" aria-labelledby="size-sheet-title" hidden>
+    <div class="size-sheet__panel">
+      <div class="size-sheet__head">
+        <div>
+          <span class="rail-kicker" id="size-sheet-brand">BRAND</span>
+          <h3 id="size-sheet-title">Select Size</h3>
+        </div>
+        <button type="button" class="close-btn" id="btn-size-sheet-close" aria-label="Close size selector">&times;</button>
+      </div>
+      <div class="size-sheet__body" id="size-sheet-body"></div>
+    </div>
+  </div>
+
+  <!-- Persistent Shopping Bag Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" hidden>
+    <aside class="cart-drawer__panel">
+      <div class="cart-drawer__head">
+        <div>
+          <span class="rail-kicker">UMAR CLOTHING BAG</span>
+          <h2 class="modal-heading" id="cart-drawer-title">Your Winter Bag</h2>
+        </div>
+        <button type="button" class="modal-close" id="btn-cart-close" aria-label="Close shopping bag">&times;</button>
+      </div>
+
+      <div class="cart-drawer__notice">
+        <strong>Demo Cart Mode:</strong> Items reflect verified 2026-12-02 brand prices in PKR. Direct online payment &amp; live inventory reservation require merchant API integration; you may also buy each piece directly via its verified brand link.
+      </div>
+
+      <div class="cart-drawer__items" id="cart-items-list"></div>
+
+      <div class="cart-drawer__foot" id="cart-footer">
+        <div class="cart-summary-lines">
+          <div class="cart-summary-line"><span>Items Subtotal</span><span id="cart-subtotal-val">PKR 0</span></div>
+          <div class="cart-summary-line"><span>Pakistan Courier Delivery</span><span id="cart-delivery-val">PKR 250</span></div>
+          <div class="cart-summary-line"><span>Estimated GST / Taxes</span><span>Included in PKR retail price</span></div>
+          <div class="cart-summary-line cart-summary-line--total"><span>Estimated Total</span><strong id="cart-total-val">PKR 0</strong></div>
+        </div>
+        <div class="cart-checkout-box">
+          <button type="button" class="btn-checkout-disabled" id="btn-demo-checkout" aria-describedby="demo-checkout-note">
+            Demo Checkout Unavailable (Requires Merchant Credentials)
+          </button>
+          <p class="demo-checkout-note" id="demo-checkout-note">
+            No simulated orders or fake payment confirmations are issued. Connect Shopify Storefront API or local Pakistani payment gateway credentials (e.g. JazzCash / Easypaisa / PayFast) to enable live checkout.
+          </p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Confirmation Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="scripts/app.js"></script>
+</body>
+</html>

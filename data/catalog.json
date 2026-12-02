@@ -1,0 +1,2442 @@
+{
+  "store": {
+    "name": "Umar Clothing",
+    "wordmark": "UMAR / CLOTHING",
+    "season": "Winter Runway '26",
+    "currency": "PKR",
+    "market": "Pakistan",
+    "commerceMode": "curated-demo-cart",
+    "deliveryFlatPkr": 250,
+    "freeShippingThresholdPkr": 15000,
+    "verifiedDate": "2026-12-02",
+    "disclaimer": "Umar Clothing is an independent curated Pakistani menswear storefront. Brand names and official product links identify genuine third-party listings researched on 2026-12-02 and do not imply brand sponsorship, partnership, or endorsement."
+  },
+  "looks": [
+    {
+      "id": "look-01",
+      "index": "01",
+      "slug": "cold-morning",
+      "name": "Cold Morning",
+      "tagline": "Heavyweight cream fleece layered under matte baffle insulation and relaxed drape.",
+      "tempBand": "4°C – 11°C · Islamabad / Lahore Dawn",
+      "model": {
+        "name": "Alistair",
+        "profile": "Adult male lead model, British heritage, blue eyes, sandy-brown brushed hair, light stubble",
+        "imageCutout": "assets/models/look-01-cold-morning.webp",
+        "imageFallback": "assets/models/look-01-cold-morning.png",
+        "imageOriginal": "assets/models/originals/look-01-cold-morning.png",
+        "alt": "Adult male model in Cold Morning look wearing black puffer jacket over off-white hoodie, black relaxed trousers, and black chunky sneakers"
+      },
+      "productIds": [
+        "look-01-p1",
+        "look-01-p2",
+        "look-01-p3",
+        "look-01-p4"
+      ],
+      "pins": [
+        {
+          "pinNumber": 1,
+          "productId": "look-01-p1",
+          "label": "Detachable Hood Puffer Jacket",
+          "brand": "Breakout",
+          "xPct": 38,
+          "yPct": 33
+        },
+        {
+          "pinNumber": 2,
+          "productId": "look-01-p2",
+          "label": "Regular Fit Hoodie",
+          "brand": "Outfitters",
+          "xPct": 50,
+          "yPct": 24
+        },
+        {
+          "pinNumber": 3,
+          "productId": "look-01-p3",
+          "label": "Relaxed Fit Pants",
+          "brand": "Outfitters",
+          "xPct": 57,
+          "yPct": 64
+        },
+        {
+          "pinNumber": 4,
+          "productId": "look-01-p4",
+          "label": "Borough Chunky Sole Sneakers",
+          "brand": "Cougar",
+          "xPct": 43,
+          "yPct": 91
+        }
+      ]
+    },
+    {
+      "id": "look-02",
+      "index": "02",
+      "slug": "city-commute",
+      "name": "City Commute",
+      "tagline": "Structured charcoal twill blouson over ribbed mock-neck knitwear and tailored navy chinos.",
+      "tempBand": "8°C – 15°C · Weekday Office & Transit",
+      "model": {
+        "name": "Zain",
+        "profile": "Adult Pakistani male model, neatly groomed dark hair, trimmed beard, olive skin tone",
+        "imageCutout": "assets/models/look-02-city-commute.webp",
+        "imageFallback": "assets/models/look-02-city-commute.png",
+        "imageOriginal": "assets/models/originals/look-02-city-commute.png",
+        "alt": "Adult male model in City Commute look wearing charcoal Harrington jacket over grey zip mock-neck sweater, navy chinos, and black Chelsea boots"
+      },
+      "productIds": [
+        "look-02-p1",
+        "look-02-p2",
+        "look-02-p3",
+        "look-02-p4"
+      ],
+      "pins": [
+        {
+          "pinNumber": 1,
+          "productId": "look-02-p1",
+          "label": "Charcoal Wool-Blend Collared Harrington Jacket",
+          "brand": "Diners",
+          "xPct": 38,
+          "yPct": 37
+        },
+        {
+          "pinNumber": 2,
+          "productId": "look-02-p2",
+          "label": "Mock Neck Zip Sweater",
+          "brand": "Cougar",
+          "xPct": 52,
+          "yPct": 31
+        },
+        {
+          "pinNumber": 3,
+          "productId": "look-02-p3",
+          "label": "Stellar Chino — Navy Blue",
+          "brand": "Cambridge",
+          "xPct": 56,
+          "yPct": 64
+        },
+        {
+          "pinNumber": 4,
+          "productId": "look-02-p4",
+          "label": "Faux Leather Chelsea Boots",
+          "brand": "Outfitters",
+          "xPct": 45,
+          "yPct": 90
+        }
+      ]
+    },
+    {
+      "id": "look-03",
+      "index": "03",
+      "slug": "weekend-layers",
+      "name": "Weekend Layers",
+      "tagline": "Feather-down navy puffer vest over grey marl fleece, authentic 511 blue denim, and court trainers.",
+      "tempBand": "10°C – 17°C · Afternoon Errands & Coffee",
+      "model": {
+        "name": "Hamza",
+        "profile": "Adult male model, wavy dark brown hair, neat short beard, warm tan complexion",
+        "imageCutout": "assets/models/look-03-weekend-layers.webp",
+        "imageFallback": "assets/models/look-03-weekend-layers.png",
+        "imageOriginal": "assets/models/originals/look-03-weekend-layers.png",
+        "alt": "Adult male model in Weekend Layers look wearing navy puffer vest over light grey crewneck sweatshirt, blue Levi's 511 jeans, and off-white sneakers"
+      },
+      "productIds": [
+        "look-03-p1",
+        "look-03-p2",
+        "look-03-p3",
+        "look-03-p4"
+      ],
+      "pins": [
+        {
+          "pinNumber": 1,
+          "productId": "look-03-p1",
+          "label": "Men's Feather Down Puffer Vest — Navy Blue",
+          "brand": "Diners",
+          "xPct": 43,
+          "yPct": 33
+        },
+        {
+          "pinNumber": 2,
+          "productId": "look-03-p2",
+          "label": "Crew Neck Sweatshirt",
+          "brand": "Outfitters",
+          "xPct": 63,
+          "yPct": 39
+        },
+        {
+          "pinNumber": 3,
+          "productId": "look-03-p3",
+          "label": "Levi's Men's 511 Slim Jeans — Blue",
+          "brand": "Levi's (via AK Galleria)",
+          "xPct": 55,
+          "yPct": 64
+        },
+        {
+          "pinNumber": 4,
+          "productId": "look-03-p4",
+          "label": "Multi-Piece Low-Top Sneakers",
+          "brand": "Outfitters",
+          "xPct": 45,
+          "yPct": 91
+        }
+      ]
+    },
+    {
+      "id": "look-04",
+      "index": "04",
+      "slug": "after-hours",
+      "name": "After Hours",
+      "tagline": "Matte black 100% faux-leather shell over charcoal lamb-wool knitwear and pleated trousers.",
+      "tempBand": "6°C – 13°C · Evening Dining & Late Transit",
+      "model": {
+        "name": "Tariq",
+        "profile": "Adult male model, sharp jawline, dark swept-back hair, faint stubble, composed stance",
+        "imageCutout": "assets/models/look-04-after-hours.webp",
+        "imageFallback": "assets/models/look-04-after-hours.png",
+        "imageOriginal": "assets/models/originals/look-04-after-hours.png",
+        "alt": "Adult male model in After Hours look wearing black faux-leather jacket over charcoal lamb-wool sweater, dark grey trousers, and black track-sole loafers"
+      },
+      "productIds": [
+        "look-04-p1",
+        "look-04-p2",
+        "look-04-p3",
+        "look-04-p4"
+      ],
+      "pins": [
+        {
+          "pinNumber": 1,
+          "productId": "look-04-p1",
+          "label": "Faux Leather Jacket",
+          "brand": "Breakout",
+          "xPct": 38,
+          "yPct": 33
+        },
+        {
+          "pinNumber": 2,
+          "productId": "look-04-p2",
+          "label": "Lamb Wool Crew Neck Raglan Sweater",
+          "brand": "Cambridge",
+          "xPct": 50,
+          "yPct": 29
+        },
+        {
+          "pinNumber": 3,
+          "productId": "look-04-p3",
+          "label": "Dark Grey Smart Fit Formal Trouser",
+          "brand": "Diners",
+          "xPct": 57,
+          "yPct": 64
+        },
+        {
+          "pinNumber": 4,
+          "productId": "look-04-p4",
+          "label": "Suede Leather Loafers with Track Sole",
+          "brand": "Breakout",
+          "xPct": 43,
+          "yPct": 91
+        }
+      ]
+    },
+    {
+      "id": "look-05",
+      "index": "05",
+      "slug": "mountain-air",
+      "name": "Mountain Air",
+      "tagline": "Sand hooded insulation paired with a black relaxed thermal henley, olive cargos, and cable beanie.",
+      "tempBand": "-2°C – 7°C · Murree, Nathiagali & Northern Highways",
+      "model": {
+        "name": "Bilal",
+        "profile": "Adult male model, broad athletic build, short cropped brown hair under beanie, neat full beard",
+        "imageCutout": "assets/models/look-05-mountain-air.webp",
+        "imageFallback": "assets/models/look-05-mountain-air.png",
+        "imageOriginal": "assets/models/originals/look-05-mountain-air.png",
+        "alt": "Adult male model in Mountain Air look wearing black cable-knit beanie, beige hooded puffer jacket over black thermal henley, and olive cargo trousers"
+      },
+      "productIds": [
+        "look-05-p1",
+        "look-05-p2",
+        "look-05-p3",
+        "look-05-p4"
+      ],
+      "pins": [
+        {
+          "pinNumber": 1,
+          "productId": "look-05-p1",
+          "label": "Cable Knit Beanie",
+          "brand": "Cougar",
+          "xPct": 50,
+          "yPct": 11
+        },
+        {
+          "pinNumber": 2,
+          "productId": "look-05-p2",
+          "label": "Snowline Puffer Jacket",
+          "brand": "Cougar",
+          "xPct": 38,
+          "yPct": 34
+        },
+        {
+          "pinNumber": 3,
+          "productId": "look-05-p3",
+          "label": "Levi's Men's Long-Sleeve Relaxed Henley",
+          "brand": "Levi's (via AK Galleria)",
+          "xPct": 50,
+          "yPct": 27
+        },
+        {
+          "pinNumber": 4,
+          "productId": "look-05-p4",
+          "label": "Loose Fit Cargo Trouser",
+          "brand": "Breakout",
+          "xPct": 58,
+          "yPct": 64
+        }
+      ]
+    },
+    {
+      "id": "look-06",
+      "index": "06",
+      "slug": "everyday-winter",
+      "name": "Everyday Winter",
+      "tagline": "Rust faux-suede bomber jacket layered over charcoal polar fleece, medium-indigo denim, and earth trainers.",
+      "tempBand": "7°C – 16°C · Campus, Studio & Daily Wear",
+      "model": {
+        "name": "Saad",
+        "profile": "Adult male model, clean-shaven, short textured dark chestnut hair, warm grounded presence",
+        "imageCutout": "assets/models/look-06-everyday-winter.webp",
+        "imageFallback": "assets/models/look-06-everyday-winter.png",
+        "imageOriginal": "assets/models/originals/look-06-everyday-winter.png",
+        "alt": "Adult male model in Everyday Winter look wearing rust suede bomber jacket over charcoal fleece hoodie, indigo Levi's 511 jeans, and brown lace-up trainers"
+      },
+      "productIds": [
+        "look-06-p1",
+        "look-06-p2",
+        "look-06-p3",
+        "look-06-p4"
+      ],
+      "pins": [
+        {
+          "pinNumber": 1,
+          "productId": "look-06-p1",
+          "label": "Suede Bomber Jacket",
+          "brand": "Outfitters",
+          "xPct": 38,
+          "yPct": 33
+        },
+        {
+          "pinNumber": 2,
+          "productId": "look-06-p2",
+          "label": "Polar Fleece Hoodie",
+          "brand": "Cougar",
+          "xPct": 50,
+          "yPct": 24
+        },
+        {
+          "pinNumber": 3,
+          "productId": "look-06-p3",
+          "label": "Levi's Men's 511 Slim Jeans — Med Indigo",
+          "brand": "Levi's (via AK Galleria)",
+          "xPct": 57,
+          "yPct": 64
+        },
+        {
+          "pinNumber": 4,
+          "productId": "look-06-p4",
+          "label": "Lace-Up Trainer — Brown",
+          "brand": "Breakout",
+          "xPct": 43,
+          "yPct": 91
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "look-01-p1",
+      "handle": "26wjk260-blk",
+      "lookId": "look-01",
+      "lookName": "Cold Morning",
+      "pinNumber": 1,
+      "role": "Outerwear",
+      "category": "Jackets",
+      "brand": "Breakout",
+      "retailer": "Breakout",
+      "title": "Detachable Hood Puffer Jacket",
+      "officialTitle": "DETACHABLE HOOD PUFFER JACKET",
+      "officialProductId": "9653493334070",
+      "officialUrl": "https://breakout.com.pk/products/26wjk260-blk",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 14499,
+      "compareAtPricePkr": null,
+      "primaryColor": "Black",
+      "material": "100% Polyester shell and padded fill",
+      "fit": "Regular padded winter fit",
+      "care": "Cool gentle wipe or cold machine wash",
+      "description": "Detachable hood puffer jacket features a cozy padded design with a removable hood for versatile styling. Offering warmth and comfort on colder days, it pairs effortlessly with jeans, joggers, or casual trousers. 100% Polyester",
+      "image": "assets/products/26wjk260-blk.webp",
+      "imageFallback": "assets/products/26wjk260-blk.png",
+      "imageOriginal": "assets/products/originals/26wjk260-blk.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0202/5884/8822/files/26WJK260-BLK_4.jpg?v=1793880798",
+        "width": 2027,
+        "height": 3000
+      },
+      "variants": [
+        {
+          "variantId": "48502028664886",
+          "sku": "26WJK260-00S-BLK",
+          "color": "Black",
+          "size": "S",
+          "pricePkr": 14499,
+          "inStock": true
+        },
+        {
+          "variantId": "48502028697654",
+          "sku": "26WJK260-00M-BLK",
+          "color": "Black",
+          "size": "M",
+          "pricePkr": 14499,
+          "inStock": true
+        },
+        {
+          "variantId": "48502028730422",
+          "sku": "26WJK260-00L-BLK",
+          "color": "Black",
+          "size": "L",
+          "pricePkr": 14499,
+          "inStock": true
+        },
+        {
+          "variantId": "48502028763190",
+          "sku": "26WJK260-0XL-BLK",
+          "color": "Black",
+          "size": "XL",
+          "pricePkr": 14499,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "48502028664886",
+      "inStock": true
+    },
+    {
+      "id": "look-01-p2",
+      "handle": "f0631-107",
+      "lookId": "look-01",
+      "lookName": "Cold Morning",
+      "pinNumber": 2,
+      "role": "Mid Layer",
+      "category": "Hoodies",
+      "brand": "Outfitters",
+      "retailer": "Outfitters",
+      "title": "Regular Fit Hoodie",
+      "officialTitle": "Regular Fit Hoodie",
+      "officialProductId": "8539462107327",
+      "officialUrl": "https://outfitters.com.pk/products/f0631-107",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 5990,
+      "compareAtPricePkr": null,
+      "primaryColor": "Coconut Milk",
+      "material": "80% Cotton, 20% Polyester fleece",
+      "fit": "Regular fit",
+      "care": "Machine wash up to 30°C gentle cycle, do not bleach or tumble dry",
+      "description": "FIT : Regular The name says it all the right size slightly snugs the body leaving enough room for comfort in the sleeves and waist. Does not taper down and offers a relaxed silhouette for your everyday looks Composition & Care 80% Cotton 20% Polyester Machine wash up to 30C/86F, gentle cycle Do not bleach Iron up to 110C/230F Do not iron directly on prints/embroidery/embellishments Do not dry clean Do not tumble dry",
+      "image": "assets/products/f0631-107.webp",
+      "imageFallback": "assets/products/f0631-107.png",
+      "imageOriginal": "assets/products/originals/f0631-107.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0631107003_2.jpg?v=1789020911",
+        "width": 1920,
+        "height": 2879
+      },
+      "variants": [
+        {
+          "variantId": "45961988505791",
+          "sku": "F0631-107-003-50722819",
+          "color": "Coconut Milk",
+          "size": "S",
+          "pricePkr": 5990,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988473023",
+          "sku": "F0631-107-003-50722820",
+          "color": "Coconut Milk",
+          "size": "M",
+          "pricePkr": 5990,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988440255",
+          "sku": "F0631-107-003-50722821",
+          "color": "Coconut Milk",
+          "size": "L",
+          "pricePkr": 5990,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988538559",
+          "sku": "F0631-107-003-50722822",
+          "color": "Coconut Milk",
+          "size": "XL",
+          "pricePkr": 5990,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988636863",
+          "sku": "F0631-107-902-50722825",
+          "color": "Jet Black",
+          "size": "S",
+          "pricePkr": 5990,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988604095",
+          "sku": "F0631-107-902-50722824",
+          "color": "Jet Black",
+          "size": "M",
+          "pricePkr": 5990,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988571327",
+          "sku": "F0631-107-902-50722823",
+          "color": "Jet Black",
+          "size": "L",
+          "pricePkr": 5990,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988669631",
+          "sku": "F0631-107-902-50722826",
+          "color": "Jet Black",
+          "size": "XL",
+          "pricePkr": 5990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "45961988505791",
+      "inStock": true
+    },
+    {
+      "id": "look-01-p3",
+      "handle": "f0823-108",
+      "lookId": "look-01",
+      "lookName": "Cold Morning",
+      "pinNumber": 3,
+      "role": "Trousers",
+      "category": "Trousers",
+      "brand": "Outfitters",
+      "retailer": "Outfitters",
+      "title": "Relaxed Fit Pants",
+      "officialTitle": "Relaxed Fit Pants",
+      "officialProductId": "15423181979839",
+      "officialUrl": "https://outfitters.com.pk/products/f0823-108",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 7990,
+      "compareAtPricePkr": null,
+      "primaryColor": "Black",
+      "material": "68% Polyester, 26% Cotton, 6% Spandex",
+      "fit": "Relaxed wide-straight fit",
+      "care": "Machine wash up to 30°C gentle cycle, do not dry clean",
+      "description": "FIT: Relaxed A comfortable jean style designed for ease of movement and a casual appearance, offering a laid-back fashion choice prioritizing comfort and versatility Composition & Care 68% Polyester 26% Cotton 6% Spandex Machine wash up to 30C/86F, gentle cycle Do not bleach Iron up to 110C/230F Do not iron directly on prints/embroidery/embellishments Do not dry clean Do not tumble dry",
+      "image": "assets/products/f0823-108.webp",
+      "imageFallback": "assets/products/f0823-108.png",
+      "imageOriginal": "assets/products/originals/f0823-108.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0823108901LOWER2.jpg?v=1794483016",
+        "width": 1920,
+        "height": 2879
+      },
+      "variants": [
+        {
+          "variantId": "67714197586111",
+          "sku": "F0823-108-901-50711747",
+          "color": "Black",
+          "size": "30",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197618879",
+          "sku": "F0823-108-901-50711750",
+          "color": "Black",
+          "size": "32",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197651647",
+          "sku": "F0823-108-901-50711751",
+          "color": "Black",
+          "size": "34",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197684415",
+          "sku": "F0823-108-901-50711748",
+          "color": "Black",
+          "size": "36",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197717183",
+          "sku": "F0823-108-901-50711749",
+          "color": "Black",
+          "size": "38",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197422271",
+          "sku": "F0823-108-801-50711742",
+          "color": "Brown",
+          "size": "30",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197455039",
+          "sku": "F0823-108-801-50711743",
+          "color": "Brown",
+          "size": "32",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197487807",
+          "sku": "F0823-108-801-50711744",
+          "color": "Brown",
+          "size": "34",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197520575",
+          "sku": "F0823-108-801-50711745",
+          "color": "Brown",
+          "size": "36",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197553343",
+          "sku": "F0823-108-801-50711746",
+          "color": "Brown",
+          "size": "38",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197258431",
+          "sku": "F0823-108-112-50711741",
+          "color": "Yellow Beige",
+          "size": "30",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197291199",
+          "sku": "F0823-108-112-50711737",
+          "color": "Yellow Beige",
+          "size": "32",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197323967",
+          "sku": "F0823-108-112-50711738",
+          "color": "Yellow Beige",
+          "size": "34",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197356735",
+          "sku": "F0823-108-112-50711739",
+          "color": "Yellow Beige",
+          "size": "36",
+          "pricePkr": 7990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714197389503",
+          "sku": "F0823-108-112-50711740",
+          "color": "Yellow Beige",
+          "size": "38",
+          "pricePkr": 7990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "67714197586111",
+      "inStock": true
+    },
+    {
+      "id": "look-01-p4",
+      "handle": "borough-chunky-sole-sneakers-msf627",
+      "lookId": "look-01",
+      "lookName": "Cold Morning",
+      "pinNumber": 4,
+      "role": "Footwear",
+      "category": "Footwear",
+      "brand": "Cougar",
+      "retailer": "Cougar",
+      "title": "Borough Chunky Sole Sneakers",
+      "officialTitle": "Borough Chunky Sole Sneakers",
+      "officialProductId": "15510865838396",
+      "officialUrl": "https://www.cougar.com.pk/products/borough-chunky-sole-sneakers-msf627",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 9099,
+      "compareAtPricePkr": 12999,
+      "primaryColor": "Black",
+      "material": "Mixed smooth & textured synthetic upper, chunky rubber sole",
+      "fit": "Low-top structured fit",
+      "care": "Wipe clean with damp soft cloth",
+      "description": "Design Details: Mixed smooth and textured panels, tonal laces, padded collar, chunky brown sole Style: Low-top sneakers Fit: Low-top",
+      "image": "assets/products/borough-chunky-sole-sneakers-msf627.webp",
+      "imageFallback": "assets/products/borough-chunky-sole-sneakers-msf627.png",
+      "imageOriginal": "assets/products/originals/borough-chunky-sole-sneakers-msf627.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3880.webp?v=1795615979",
+        "width": 1920,
+        "height": 2880
+      },
+      "variants": [
+        {
+          "variantId": "68255537135932",
+          "sku": "MSF627-w40-BLK",
+          "color": "Black",
+          "size": "40",
+          "pricePkr": 9099,
+          "inStock": true
+        },
+        {
+          "variantId": "68255537168700",
+          "sku": "MSF627-w41-BLK",
+          "color": "Black",
+          "size": "41",
+          "pricePkr": 9099,
+          "inStock": true
+        },
+        {
+          "variantId": "68255537201468",
+          "sku": "MSF627-w42-BLK",
+          "color": "Black",
+          "size": "42",
+          "pricePkr": 9099,
+          "inStock": true
+        },
+        {
+          "variantId": "68255537234236",
+          "sku": "MSF627-w43-BLK",
+          "color": "Black",
+          "size": "43",
+          "pricePkr": 9099,
+          "inStock": true
+        },
+        {
+          "variantId": "68255537267004",
+          "sku": "MSF627-w44-BLK",
+          "color": "Black",
+          "size": "44",
+          "pricePkr": 9099,
+          "inStock": true
+        },
+        {
+          "variantId": "68255537299772",
+          "sku": "MSF627-w45-BLK",
+          "color": "Black",
+          "size": "45",
+          "pricePkr": 9099,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "68255537135932",
+      "inStock": true
+    },
+    {
+      "id": "look-02-p1",
+      "handle": "sij-0004-charcoal",
+      "lookId": "look-02",
+      "lookName": "City Commute",
+      "pinNumber": 1,
+      "role": "Outerwear",
+      "category": "Jackets",
+      "brand": "Diners",
+      "retailer": "Diners",
+      "title": "Charcoal Wool-Blend Collared Harrington Jacket",
+      "officialTitle": "Charcoal Wool-Blend Collared Harrington Jacket",
+      "officialProductId": "15512082022696",
+      "officialUrl": "https://diners.com.pk/products/sij-0004-charcoal",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 12990,
+      "compareAtPricePkr": null,
+      "primaryColor": "Charcoal",
+      "material": "Outer: 65% Polyester, 35% Viscose brushed twill; Inner: 100% Cotton lining",
+      "fit": "Relaxed tailored blouson fit",
+      "care": "Dry clean recommended or gentle cold care",
+      "description": "Elevate your everyday wardrobe with this classic men's charcoal Harrington jacket , designed for effortless layering and timeless casual style. Featuring a structured shirt collar, a durable metal full-zip closure, and practical side pockets, this relaxed-fit blouson delivers warmth without bulk. Its elasticized cuffs and ribbed waistband ensure a clean, tailored silhouette that pairs seamlessly with tees, knits, jeans, or chinos. Fabric Composition: Outer Shell: 65% Polyester, 35% Viscose (soft-brushed twill weave) Inner Lining: 100% Cotton (breathable lining for all-day comfort) Care Instruc",
+      "image": "assets/products/sij-0004-charcoal.webp",
+      "imageFallback": "assets/products/sij-0004-charcoal.png",
+      "imageOriginal": "assets/products/originals/sij-0004-charcoal.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/SIJ0004-CHARCOAL-01.webp?v=1795606339",
+        "width": 1419,
+        "height": 2133
+      },
+      "variants": [
+        {
+          "variantId": "68289773437224",
+          "sku": "SIJ-0004-CHARCOAL",
+          "color": "Charcoal",
+          "size": "M",
+          "pricePkr": 12990,
+          "inStock": true
+        },
+        {
+          "variantId": "68289773469992",
+          "sku": "SIJ-0004-CHARCOAL",
+          "color": "Charcoal",
+          "size": "L",
+          "pricePkr": 12990,
+          "inStock": true
+        },
+        {
+          "variantId": "68289773502760",
+          "sku": "SIJ-0004-CHARCOAL",
+          "color": "Charcoal",
+          "size": "XL",
+          "pricePkr": 12990,
+          "inStock": true
+        },
+        {
+          "variantId": "68289773535528",
+          "sku": "SIJ-0004-CHARCOAL",
+          "color": "Charcoal",
+          "size": "XXL",
+          "pricePkr": 12990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "68289773437224",
+      "inStock": true
+    },
+    {
+      "id": "look-02-p2",
+      "handle": "cm-2678-a-zp2627",
+      "lookId": "look-02",
+      "lookName": "City Commute",
+      "pinNumber": 2,
+      "role": "Knitwear",
+      "category": "Knitwear",
+      "brand": "Cougar",
+      "retailer": "Cougar",
+      "title": "Mock Neck Zip Sweater",
+      "officialTitle": "Mock Neck Zip Sweater",
+      "officialProductId": "15512341676348",
+      "officialUrl": "https://www.cougar.com.pk/products/cm-2678-a-zp2627",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 4899,
+      "compareAtPricePkr": 6999,
+      "primaryColor": "Grey",
+      "material": "Viscose, Polyester, Nylon (VPN) ribbed knit",
+      "fit": "Regular fit",
+      "care": "Gentle cold hand wash, dry flat",
+      "description": "Design Details: Mock neck, full zip front, ribbed knit, raglan sleeves, ribbed cuffs and hem Style: Zip sweater Fit: Regular Composition: Viscose, Polyester, Nylon (VPN)",
+      "image": "assets/products/cm-2678-a-zp2627.webp",
+      "imageFallback": "assets/products/cm-2678-a-zp2627.png",
+      "imageOriginal": "assets/products/originals/cm-2678-a-zp2627.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/mensshirts_0001_IMG_8855.webp?v=1796135400",
+        "width": 1920,
+        "height": 2880
+      },
+      "variants": [
+        {
+          "variantId": "68262521045308",
+          "sku": "ZP2627-00S-GRY",
+          "color": "Grey",
+          "size": "S",
+          "pricePkr": 4899,
+          "inStock": true
+        },
+        {
+          "variantId": "68262521078076",
+          "sku": "ZP2627-00M-GRY",
+          "color": "Grey",
+          "size": "M",
+          "pricePkr": 4899,
+          "inStock": true
+        },
+        {
+          "variantId": "68262521110844",
+          "sku": "ZP2627-00L-GRY",
+          "color": "Grey",
+          "size": "L",
+          "pricePkr": 4899,
+          "inStock": true
+        },
+        {
+          "variantId": "68262521143612",
+          "sku": "ZP2627-0XL-GRY",
+          "color": "Grey",
+          "size": "XL",
+          "pricePkr": 4899,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "68262521045308",
+      "inStock": true
+    },
+    {
+      "id": "look-02-p3",
+      "handle": "stellar-chino-ccts2201-navy",
+      "lookId": "look-02",
+      "lookName": "City Commute",
+      "pinNumber": 3,
+      "role": "Trousers",
+      "category": "Trousers",
+      "brand": "Cambridge",
+      "retailer": "Cambridge",
+      "title": "Stellar Chino — Navy Blue",
+      "officialTitle": "STELLAR CHINO - NAVY BLUE",
+      "officialProductId": "6821923553366",
+      "officialUrl": "https://thecambridgeshop.com/products/stellar-chino-ccts2201-navy",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 2498,
+      "compareAtPricePkr": 4995,
+      "primaryColor": "Navy Blue",
+      "material": "Fine cotton with peach finish & flexible waistband",
+      "fit": "Slim tailored fit",
+      "care": "Machine wash cold inside out, warm iron",
+      "description": "Description: Smartly designed chino pant crafted from fine cotton with peach finish. This relatively light-weight chino has flexible waistband bringing ease in movement. Additional features include two buttoned welt back pockets, two side cross pockets, front coin pocket and zipper fly. Slim Fit Slim fit, light weight chinos with flexible waistband, two buttoned welt back pockets, two side cross pockets, front coin p",
+      "image": "assets/products/stellar-chino-ccts2201-navy.webp",
+      "imageFallback": "assets/products/stellar-chino-ccts2201-navy.png",
+      "imageOriginal": "assets/products/originals/stellar-chino-ccts2201-navy.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0283/5510/0758/products/IMG_8747.jpg?v=1666167651",
+        "width": 1800,
+        "height": 2700
+      },
+      "variants": [
+        {
+          "variantId": "45509877006631",
+          "sku": "CCTS2201",
+          "color": "Navy Blue",
+          "size": "W32/L30",
+          "pricePkr": 2498,
+          "inStock": true
+        },
+        {
+          "variantId": "45509877268775",
+          "sku": "CCTM2201",
+          "color": "Navy Blue",
+          "size": "W32/L31",
+          "pricePkr": 2498,
+          "inStock": true
+        },
+        {
+          "variantId": "45509877301543",
+          "sku": "CCTM2201",
+          "color": "Navy Blue",
+          "size": "W33/L31",
+          "pricePkr": 2498,
+          "inStock": true
+        },
+        {
+          "variantId": "45509877367079",
+          "sku": "CCTM2201",
+          "color": "Navy Blue",
+          "size": "W35/L31",
+          "pricePkr": 2498,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "45509877006631",
+      "inStock": true
+    },
+    {
+      "id": "look-02-p4",
+      "handle": "f0423-112-a",
+      "lookId": "look-02",
+      "lookName": "City Commute",
+      "pinNumber": 4,
+      "role": "Footwear",
+      "category": "Footwear",
+      "brand": "Outfitters",
+      "retailer": "Outfitters",
+      "title": "Faux Leather Chelsea Boots",
+      "officialTitle": "Faux Leather Chelsea Boots",
+      "officialProductId": "8536106041535",
+      "officialUrl": "https://outfitters.com.pk/products/f0423-112-a",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 10990,
+      "compareAtPricePkr": null,
+      "primaryColor": "Black",
+      "material": "Faux leather upper with elastic gusset & lug sole",
+      "fit": "Standard European sizing",
+      "care": "Do not wash or submerge; wipe clean only",
+      "description": "Composition & Care: Do not wash Do not bleach Do not dry clean Do not tumble dry Do not submerge in water",
+      "image": "assets/products/f0423-112-a.webp",
+      "imageFallback": "assets/products/f0423-112-a.png",
+      "imageOriginal": "assets/products/originals/f0423-112-a.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0423112901_5.jpg?v=1785490625",
+        "width": 1920,
+        "height": 2879
+      },
+      "variants": [
+        {
+          "variantId": "45954258272447",
+          "sku": "F0423/112/901-50709596",
+          "color": "Black",
+          "size": "41",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "45954258305215",
+          "sku": "F0423/112/901-50709597",
+          "color": "Black",
+          "size": "42",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "45954258337983",
+          "sku": "F0423/112/901-50709598",
+          "color": "Black",
+          "size": "43",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "45954258370751",
+          "sku": "F0423/112/901-50709599",
+          "color": "Black",
+          "size": "44",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "45954258403519",
+          "sku": "F0423/112/901-50709600",
+          "color": "Black",
+          "size": "45",
+          "pricePkr": 10990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "45954258272447",
+      "inStock": true
+    },
+    {
+      "id": "look-03-p1",
+      "handle": "oa1706-navy",
+      "lookId": "look-03",
+      "lookName": "Weekend Layers",
+      "pinNumber": 1,
+      "role": "Outerwear",
+      "category": "Jackets",
+      "brand": "Diners",
+      "retailer": "Diners",
+      "title": "Men's Feather Down Puffer Vest — Navy Blue",
+      "officialTitle": "Men's Feather Down Puffer Vest - Navy Blue",
+      "officialProductId": "15499718132008",
+      "officialUrl": "https://diners.com.pk/products/oa1706-navy",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 16490,
+      "compareAtPricePkr": null,
+      "primaryColor": "Navy Blue",
+      "material": "85% Nylon shell with lightweight feather down fill",
+      "fit": "Tailored layering vest fit",
+      "care": "Gentle cold spot/specialist clean; air dry",
+      "description": "Elevate your winter wardrobe with the Men's Imported Feather Down Puffer Vest by Diners . Engineered for effortless layering, this sleek sleeveless puffer jacket combines lightweight insulation with a modern, tailored silhouette. The subtle chevron quilting and rich navy blue matte finish make it versatile enough to wear over a crisp button-down shirt for a smart-casual look or layered over a knit sweater on chilly days. Why You'll Love It: Lightweight Feather Down Fill: Traps body heat effectively to keep you warm without adding heavy bulk. Flexible Stretch Shell: Crafted from an 85% Nylon, 1",
+      "image": "assets/products/oa1706-navy.webp",
+      "imageFallback": "assets/products/oa1706-navy.png",
+      "imageOriginal": "assets/products/originals/oa1706-navy.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/OA1706-NAVY-02.webp?v=1795158648",
+        "width": 1419,
+        "height": 2133
+      },
+      "variants": [
+        {
+          "variantId": "68237376586024",
+          "sku": "OA1706-NAVY",
+          "color": "Navy Blue",
+          "size": "S",
+          "pricePkr": 16490,
+          "inStock": true
+        },
+        {
+          "variantId": "68237376618792",
+          "sku": "OA1706-NAVY",
+          "color": "Navy Blue",
+          "size": "M",
+          "pricePkr": 16490,
+          "inStock": true
+        },
+        {
+          "variantId": "68237376651560",
+          "sku": "OA1706-NAVY",
+          "color": "Navy Blue",
+          "size": "L",
+          "pricePkr": 16490,
+          "inStock": true
+        },
+        {
+          "variantId": "68237376684328",
+          "sku": "OA1706-NAVY",
+          "color": "Navy Blue",
+          "size": "XL",
+          "pricePkr": 16490,
+          "inStock": true
+        },
+        {
+          "variantId": "68237376717096",
+          "sku": "OA1706-NAVY",
+          "color": "Navy Blue",
+          "size": "XXL",
+          "pricePkr": 16490,
+          "inStock": true
+        },
+        {
+          "variantId": "68237376749864",
+          "sku": "OA1706-NAVY",
+          "color": "Navy Blue",
+          "size": "XXXL",
+          "pricePkr": 16490,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "68237376586024",
+      "inStock": true
+    },
+    {
+      "id": "look-03-p2",
+      "handle": "f0628-107",
+      "lookId": "look-03",
+      "lookName": "Weekend Layers",
+      "pinNumber": 2,
+      "role": "Mid Layer",
+      "category": "Hoodies",
+      "brand": "Outfitters",
+      "retailer": "Outfitters",
+      "title": "Crew Neck Sweatshirt",
+      "officialTitle": "Crew Neck Sweatshirt",
+      "officialProductId": "8539462041791",
+      "officialUrl": "https://outfitters.com.pk/products/f0628-107",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 4490,
+      "compareAtPricePkr": null,
+      "primaryColor": "Light Grey Marl",
+      "material": "80% Cotton, 20% Polyester fleece",
+      "fit": "Regular fit",
+      "care": "Machine wash up to 30°C gentle cycle, do not bleach",
+      "description": "FIT : Regular The name says it all the right size slightly snugs the body leaving enough room for comfort in the sleeves and waist. Does not taper down and offers a relaxed silhouette for your everyday looks Composition & Care 80% Cotton 20% Polyester Machine wash up to 30C/86F, gentle cycle Do not bleach Iron up to 110C/230F Do not iron directly on prints/embroidery/embellishments Do not dry clean Do not tumble dry",
+      "image": "assets/products/f0628-107.webp",
+      "imageFallback": "assets/products/f0628-107.png",
+      "imageOriginal": "assets/products/originals/f0628-107.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0628107915-3.jpg?v=1791442364",
+        "width": 1920,
+        "height": 2879
+      },
+      "variants": [
+        {
+          "variantId": "45961988341951",
+          "sku": "F0628-107-915-50721485",
+          "color": "Light Grey Marl",
+          "size": "S",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988309183",
+          "sku": "F0628-107-915-50721486",
+          "color": "Light Grey Marl",
+          "size": "M",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988276415",
+          "sku": "F0628-107-915-50721487",
+          "color": "Light Grey Marl",
+          "size": "L",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988374719",
+          "sku": "F0628-107-915-50721488",
+          "color": "Light Grey Marl",
+          "size": "XL",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988079807",
+          "sku": "F0628-107-804-50721477",
+          "color": "Chocolate Brown",
+          "size": "S",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988047039",
+          "sku": "F0628-107-804-50721478",
+          "color": "Chocolate Brown",
+          "size": "M",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988014271",
+          "sku": "F0628-107-804-50721479",
+          "color": "Chocolate Brown",
+          "size": "L",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988112575",
+          "sku": "F0628-107-804-50721480",
+          "color": "Chocolate Brown",
+          "size": "XL",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988210879",
+          "sku": "F0628-107-902-50721483",
+          "color": "Jet Black",
+          "size": "S",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988178111",
+          "sku": "F0628-107-902-50721482",
+          "color": "Jet Black",
+          "size": "M",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988145343",
+          "sku": "F0628-107-902-50721481",
+          "color": "Jet Black",
+          "size": "L",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961988243647",
+          "sku": "F0628-107-902-50721484",
+          "color": "Jet Black",
+          "size": "XL",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961987948735",
+          "sku": "F0628-107-007-50721473",
+          "color": "Sand",
+          "size": "S",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961987915967",
+          "sku": "F0628-107-007-50721474",
+          "color": "Sand",
+          "size": "M",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961987883199",
+          "sku": "F0628-107-007-50721475",
+          "color": "Sand",
+          "size": "L",
+          "pricePkr": 4490,
+          "inStock": true
+        },
+        {
+          "variantId": "45961987981503",
+          "sku": "F0628-107-007-50721476",
+          "color": "Sand",
+          "size": "XL",
+          "pricePkr": 4490,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "45961988341951",
+      "inStock": true
+    },
+    {
+      "id": "look-03-p3",
+      "handle": "levi-s-men-s-511-slim-jeans-lv-04511-6071-blue",
+      "lookId": "look-03",
+      "lookName": "Weekend Layers",
+      "pinNumber": 3,
+      "role": "Denim",
+      "category": "Trousers",
+      "brand": "Levi's (via AK Galleria)",
+      "retailer": "AK Galleria",
+      "title": "Levi's Men's 511 Slim Jeans — Blue",
+      "officialTitle": "Levi's",
+      "officialProductId": "6880386678913",
+      "officialUrl": "https://akgalleria.com/products/levi-s-men-s-511-slim-jeans-lv-04511-6071-blue",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 6490,
+      "compareAtPricePkr": null,
+      "primaryColor": "Blue",
+      "material": "Cotton-blend stretch denim (5-pocket construction)",
+      "fit": "511 Slim fit (narrow through seat and thigh)",
+      "care": "Machine wash cold inside out with like colors",
+      "description": "Think of this modern slim as not-so-skinny skinny jeans. (If you want the style, but not the feeling, this is a great alternative) With a streamlined fit that's narrow through the seat and thigh, our 511 Slim is perfectly calibrated to look good with everything-without looking like you're trying too hard.",
+      "image": "assets/products/levi-s-men-s-511-slim-jeans-lv-04511-6071-blue.webp",
+      "imageFallback": "assets/products/levi-s-men-s-511-slim-jeans-lv-04511-6071-blue.png",
+      "imageOriginal": "assets/products/originals/levi-s-men-s-511-slim-jeans-lv-04511-6071-blue.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0569/4514/8033/files/72be8d773cb75b04171c29cbf729d5e8.jpg?v=1791801072",
+        "width": 1200,
+        "height": 1800
+      },
+      "variants": [
+        {
+          "variantId": "40124921675905",
+          "sku": "04511-60713030",
+          "color": "Blue",
+          "size": "30/30",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921708673",
+          "sku": "04511-60713032",
+          "color": "Blue",
+          "size": "30/32",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921741441",
+          "sku": "04511-60713228",
+          "color": "Blue",
+          "size": "32/28",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921774209",
+          "sku": "04511-60713230",
+          "color": "Blue",
+          "size": "32/30",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921806977",
+          "sku": "04511-60713232",
+          "color": "Blue",
+          "size": "32/32",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921839745",
+          "sku": "04511-60713428",
+          "color": "Blue",
+          "size": "34/28",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921872513",
+          "sku": "04511-60713430",
+          "color": "Blue",
+          "size": "34/30",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921905281",
+          "sku": "04511-60713432",
+          "color": "Blue",
+          "size": "34/32",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921938049",
+          "sku": "04511-60713434",
+          "color": "Blue",
+          "size": "34/34",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124921970817",
+          "sku": "04511-60713630",
+          "color": "Blue",
+          "size": "36/30",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124922003585",
+          "sku": "04511-60713632",
+          "color": "Blue",
+          "size": "36/32",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124922036353",
+          "sku": "04511-60713832",
+          "color": "Blue",
+          "size": "38/32",
+          "pricePkr": 6490,
+          "inStock": true
+        },
+        {
+          "variantId": "40124922069121",
+          "sku": "04511-60714032",
+          "color": "Blue",
+          "size": "40/32",
+          "pricePkr": 6490,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "40124921675905",
+      "inStock": true
+    },
+    {
+      "id": "look-03-p4",
+      "handle": "f0432-112",
+      "lookId": "look-03",
+      "lookName": "Weekend Layers",
+      "pinNumber": 4,
+      "role": "Footwear",
+      "category": "Footwear",
+      "brand": "Outfitters",
+      "retailer": "Outfitters",
+      "title": "Multi-Piece Low-Top Sneakers",
+      "officialTitle": "Multi-Piece Low-Top Sneakers",
+      "officialProductId": "15423175065791",
+      "officialUrl": "https://outfitters.com.pk/products/f0432-112",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 10990,
+      "compareAtPricePkr": null,
+      "primaryColor": "Off White",
+      "material": "Multi-panel faux-leather & textile upper",
+      "fit": "Standard European sizing",
+      "care": "Wipe clean with damp cloth; do not tumble dry",
+      "description": "Composition & Care: Do not wash Do not bleach Do not dry clean Do not tumble dry Do not submerge in water",
+      "image": "assets/products/f0432-112.webp",
+      "imageFallback": "assets/products/f0432-112.png",
+      "imageOriginal": "assets/products/originals/f0432-112.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0432112002_5.jpg?v=1793095618",
+        "width": 1920,
+        "height": 2879
+      },
+      "variants": [
+        {
+          "variantId": "67714157347007",
+          "sku": "F0432-112-002-50712480",
+          "color": "Off White",
+          "size": "40",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157379775",
+          "sku": "F0432-112-002-50712481",
+          "color": "Off White",
+          "size": "41",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157412543",
+          "sku": "F0432-112-002-50712482",
+          "color": "Off White",
+          "size": "42",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157445311",
+          "sku": "F0432-112-002-50712483",
+          "color": "Off White",
+          "size": "43",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157478079",
+          "sku": "F0432-112-002-50712484",
+          "color": "Off White",
+          "size": "44",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157510847",
+          "sku": "F0432-112-002-50712485",
+          "color": "Off White",
+          "size": "45",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157543615",
+          "sku": "F0432-112-901-50712486",
+          "color": "Black",
+          "size": "40",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157576383",
+          "sku": "F0432-112-901-50712487",
+          "color": "Black",
+          "size": "41",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157609151",
+          "sku": "F0432-112-901-50712488",
+          "color": "Black",
+          "size": "42",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157641919",
+          "sku": "F0432-112-901-50712489",
+          "color": "Black",
+          "size": "43",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157674687",
+          "sku": "F0432-112-901-50712490",
+          "color": "Black",
+          "size": "44",
+          "pricePkr": 10990,
+          "inStock": true
+        },
+        {
+          "variantId": "67714157707455",
+          "sku": "F0432-112-901-50712491",
+          "color": "Black",
+          "size": "45",
+          "pricePkr": 10990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "67714157347007",
+      "inStock": true
+    },
+    {
+      "id": "look-04-p1",
+      "handle": "26wjk281-blk",
+      "lookId": "look-04",
+      "lookName": "After Hours",
+      "pinNumber": 1,
+      "role": "Outerwear",
+      "category": "Jackets",
+      "brand": "Breakout",
+      "retailer": "Breakout",
+      "title": "Faux Leather Jacket",
+      "officialTitle": "FAUX LEATHER JACKET",
+      "officialProductId": "9710420983862",
+      "officialUrl": "https://breakout.com.pk/products/26wjk281-blk",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 13999,
+      "compareAtPricePkr": null,
+      "primaryColor": "Black",
+      "material": "100% Faux Leather (man-made polyurethane shell)",
+      "fit": "Clean straight casual fit",
+      "care": "Wipe clean only; do not machine wash or iron",
+      "description": "The faux leather jacket features a sleek finish and a timeless silhouette for an effortlessly edgy look. Perfect for versatile layering, it pairs effortlessly with jeans, trousers, or casual outfits. 100% Faux Leather",
+      "image": "assets/products/26wjk281-blk.webp",
+      "imageFallback": "assets/products/26wjk281-blk.png",
+      "imageOriginal": "assets/products/originals/26wjk281-blk.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0202/5884/8822/files/26WJK281-BLK_5.jpg?v=1794573486",
+        "width": 2666,
+        "height": 4000
+      },
+      "variants": [
+        {
+          "variantId": "48716020252726",
+          "sku": "26WJK281-00S-BLK",
+          "color": "Black",
+          "size": "S",
+          "pricePkr": 13999,
+          "inStock": true
+        },
+        {
+          "variantId": "48716020285494",
+          "sku": "26WJK281-00M-BLK",
+          "color": "Black",
+          "size": "M",
+          "pricePkr": 13999,
+          "inStock": true
+        },
+        {
+          "variantId": "48716020318262",
+          "sku": "26WJK281-00L-BLK",
+          "color": "Black",
+          "size": "L",
+          "pricePkr": 13999,
+          "inStock": true
+        },
+        {
+          "variantId": "48716020351030",
+          "sku": "26WJK281-0XL-BLK",
+          "color": "Black",
+          "size": "XL",
+          "pricePkr": 13999,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "48716020252726",
+      "inStock": true
+    },
+    {
+      "id": "look-04-p2",
+      "handle": "lamb-wool-raglan-sweater-swp27-6-charcoal",
+      "lookId": "look-04",
+      "lookName": "After Hours",
+      "pinNumber": 2,
+      "role": "Knitwear",
+      "category": "Knitwear",
+      "brand": "Cambridge",
+      "retailer": "Cambridge",
+      "title": "Lamb Wool Crew Neck Raglan Sweater",
+      "officialTitle": "LAMB WOOL CREW NECK RAGLAN SWEATER",
+      "officialProductId": "10456834277671",
+      "officialUrl": "https://thecambridgeshop.com/products/lamb-wool-raglan-sweater-swp27-6-charcoal",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 9995,
+      "compareAtPricePkr": null,
+      "primaryColor": "Charcoal",
+      "material": "80% Lamb's Wool, 20% Nylon single jersey knit",
+      "fit": "Regular fit",
+      "care": "Dry clean only; steam low iron over dry pressing cloth",
+      "description": "Product Details: Crafted from 80% lamb's wool and 20% nylon for warmth, softness, and durability Features single jersey fabric for lightweight comfort and everyday wear Full sleeves create a polished and versatile appearance Regular fit balances comfort and style for all-day wear Designed for casual occasions and effortless everyday styling Care Instructions: Dry Clean Only | Steam low iron on top of the dry pressing cloth Specifications Fabric Type Single Jersey Neck Crew Neck Sleeves Full Sleeves Occasion Casual Fit Regular Fabric Composition 80% Lamb's Wool, 20% Nylon .index-tableContainer",
+      "image": "assets/products/lamb-wool-raglan-sweater-swp27-6-charcoal.webp",
+      "imageFallback": "assets/products/lamb-wool-raglan-sweater-swp27-6-charcoal.png",
+      "imageOriginal": "assets/products/originals/lamb-wool-raglan-sweater-swp27-6-charcoal.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0283/5510/0758/files/SWP27-6-charcoal_f10b9e30-35ef-4d42-8a04-6af28b7a472d.jpg?v=1793694279",
+        "width": 1500,
+        "height": 2300
+      },
+      "variants": [
+        {
+          "variantId": "52206956577063",
+          "sku": "SWP27-6",
+          "color": "Charcoal",
+          "size": "M",
+          "pricePkr": 9995,
+          "inStock": true
+        },
+        {
+          "variantId": "52206956609831",
+          "sku": "SWP27-6",
+          "color": "Charcoal",
+          "size": "L",
+          "pricePkr": 9995,
+          "inStock": true
+        },
+        {
+          "variantId": "52206956642599",
+          "sku": "SWP27-6",
+          "color": "Charcoal",
+          "size": "XL",
+          "pricePkr": 9995,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "52206956577063",
+      "inStock": true
+    },
+    {
+      "id": "look-04-p3",
+      "handle": "ba3488-d-grey",
+      "lookId": "look-04",
+      "lookName": "After Hours",
+      "pinNumber": 3,
+      "role": "Trousers",
+      "category": "Trousers",
+      "brand": "Diners",
+      "retailer": "Diners",
+      "title": "Dark Grey Smart Fit Formal Trouser",
+      "officialTitle": "Dark Grey Smart Fit Formal Trouser",
+      "officialProductId": "10286467023144",
+      "officialUrl": "https://diners.com.pk/products/ba3488-d-grey",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 4990,
+      "compareAtPricePkr": 5990,
+      "primaryColor": "Dark Grey",
+      "material": "Wash & Wear suiting blend",
+      "fit": "Smart tapered fit",
+      "care": "Gentle wash or dry clean; medium warm iron",
+      "description": "Trouser Type: Formal Fit: Smart Fit Color: Dark Grey Fabric: Wash & Wear",
+      "image": "assets/products/ba3488-d-grey.webp",
+      "imageFallback": "assets/products/ba3488-d-grey.png",
+      "imageOriginal": "assets/products/originals/ba3488-d-grey.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0752/0442/8072/files/BA3488-D-GREY-01.webp?v=1783764010",
+        "width": 1419,
+        "height": 2133
+      },
+      "variants": [
+        {
+          "variantId": "51848261009704",
+          "sku": "BA3488-D-GREY",
+          "color": "Dark Grey",
+          "size": "32",
+          "pricePkr": 4990,
+          "inStock": true
+        },
+        {
+          "variantId": "51848261042472",
+          "sku": "BA3488-D-GREY",
+          "color": "Dark Grey",
+          "size": "34",
+          "pricePkr": 4990,
+          "inStock": true
+        },
+        {
+          "variantId": "51848261075240",
+          "sku": "BA3488-D-GREY",
+          "color": "Dark Grey",
+          "size": "36",
+          "pricePkr": 4990,
+          "inStock": true
+        },
+        {
+          "variantId": "51848261108008",
+          "sku": "BA3488-D-GREY",
+          "color": "Dark Grey",
+          "size": "38",
+          "pricePkr": 4990,
+          "inStock": true
+        },
+        {
+          "variantId": "51848261140776",
+          "sku": "BA3488-D-GREY",
+          "color": "Dark Grey",
+          "size": "40",
+          "pricePkr": 4990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "51848261009704",
+      "inStock": true
+    },
+    {
+      "id": "look-04-p4",
+      "handle": "26fsh160-blk",
+      "lookId": "look-04",
+      "lookName": "After Hours",
+      "pinNumber": 4,
+      "role": "Footwear",
+      "category": "Footwear",
+      "brand": "Breakout",
+      "retailer": "Breakout",
+      "title": "Suede Leather Loafers with Track Sole",
+      "officialTitle": "SUEDE LEATHER LOAFERS WITH TRACK SOLE",
+      "officialProductId": "9657988710454",
+      "officialUrl": "https://breakout.com.pk/products/26fsh160-blk",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 11999,
+      "compareAtPricePkr": null,
+      "primaryColor": "Black",
+      "material": "100% Suede Leather upper with chunky lugged track sole",
+      "fit": "Smart-casual loafer fit",
+      "care": "Brush with suede care brush; avoid water",
+      "description": "Suede leather loafers with track sole feature a soft, textured finish and a chunky track sole for a modern, stylish look. Combining comfort with a contemporary design, they pair effortlessly with jeans, trousers, or smart casual outfits. 100% Suede Leather",
+      "image": "assets/products/26fsh160-blk.webp",
+      "imageFallback": "assets/products/26fsh160-blk.png",
+      "imageOriginal": "assets/products/originals/26fsh160-blk.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0202/5884/8822/files/26FSH160-BLK_2.jpg?v=1793959391",
+        "width": 1887,
+        "height": 2833
+      },
+      "variants": [
+        {
+          "variantId": "48509689200694",
+          "sku": "26FSH160-040-BLK",
+          "color": "Black",
+          "size": "40",
+          "pricePkr": 11999,
+          "inStock": true
+        },
+        {
+          "variantId": "48509689233462",
+          "sku": "26FSH160-041-BLK",
+          "color": "Black",
+          "size": "41",
+          "pricePkr": 11999,
+          "inStock": true
+        },
+        {
+          "variantId": "48509689266230",
+          "sku": "26FSH160-042-BLK",
+          "color": "Black",
+          "size": "42",
+          "pricePkr": 11999,
+          "inStock": true
+        },
+        {
+          "variantId": "48509689298998",
+          "sku": "26FSH160-043-BLK",
+          "color": "Black",
+          "size": "43",
+          "pricePkr": 11999,
+          "inStock": true
+        },
+        {
+          "variantId": "48509689331766",
+          "sku": "26FSH160-044-BLK",
+          "color": "Black",
+          "size": "44",
+          "pricePkr": 11999,
+          "inStock": true
+        },
+        {
+          "variantId": "48509689364534",
+          "sku": "26FSH160-045-BLK",
+          "color": "Black",
+          "size": "45",
+          "pricePkr": 11999,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "48509689200694",
+      "inStock": true
+    },
+    {
+      "id": "look-05-p1",
+      "handle": "cable-knit-beanie-wcp615-blk",
+      "lookId": "look-05",
+      "lookName": "Mountain Air",
+      "pinNumber": 1,
+      "role": "Headwear",
+      "category": "Accessories",
+      "brand": "Cougar",
+      "retailer": "Cougar",
+      "title": "Cable Knit Beanie",
+      "officialTitle": "Cable Knit Beanie",
+      "officialProductId": "15484665364796",
+      "officialUrl": "https://www.cougar.com.pk/products/cable-knit-beanie-wcp615-blk",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 1189,
+      "compareAtPricePkr": 1699,
+      "primaryColor": "Black",
+      "material": "Ribbed acrylic/knit yarn",
+      "fit": "Stretch one-size cuff",
+      "care": "Hand wash cold, reshape and dry flat",
+      "description": "Cable Knit Beanie",
+      "image": "assets/products/cable-knit-beanie-wcp615-blk.webp",
+      "imageFallback": "assets/products/cable-knit-beanie-wcp615-blk.png",
+      "imageOriginal": "assets/products/originals/cable-knit-beanie-wcp615-blk.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_5491copy.webp?v=1794575502",
+        "width": 1920,
+        "height": 2880
+      },
+      "variants": [
+        {
+          "variantId": "68165804392764",
+          "sku": "WCP615-FSZ-BLK",
+          "color": "Black",
+          "size": "One Size",
+          "pricePkr": 1189,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "68165804392764",
+      "inStock": true
+    },
+    {
+      "id": "look-05-p2",
+      "handle": "snowline-puffer-jacket-jm2697",
+      "lookId": "look-05",
+      "lookName": "Mountain Air",
+      "pinNumber": 2,
+      "role": "Outerwear",
+      "category": "Jackets",
+      "brand": "Cougar",
+      "retailer": "Cougar",
+      "title": "Snowline Puffer Jacket",
+      "officialTitle": "Snowline Puffer Jacket",
+      "officialProductId": "15502375518524",
+      "officialUrl": "https://www.cougar.com.pk/products/snowline-puffer-jacket-jm2697",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 11899,
+      "compareAtPricePkr": 16999,
+      "primaryColor": "Beige",
+      "material": "Quilted insulated synthetic shell with adjustable hood",
+      "fit": "Regular winter puffer fit",
+      "care": "Spot clean or cold gentle wash",
+      "description": "Design Details: Quilted puffer jacket with adjustable hood, concealed front closure, zip pockets, elasticated cuffs Style: Hooded Puffer Jacket",
+      "image": "assets/products/snowline-puffer-jacket-jm2697.webp",
+      "imageFallback": "assets/products/snowline-puffer-jacket-jm2697.png",
+      "imageOriginal": "assets/products/originals/snowline-puffer-jacket-jm2697.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3273copy.webp?v=1795696582",
+        "width": 1920,
+        "height": 2879
+      },
+      "variants": [
+        {
+          "variantId": "68216190632252",
+          "sku": "JM2697-00M-BEI",
+          "color": "Beige",
+          "size": "M",
+          "pricePkr": 11899,
+          "inStock": true
+        },
+        {
+          "variantId": "68216190665020",
+          "sku": "JM2697-00L-BEI",
+          "color": "Beige",
+          "size": "L",
+          "pricePkr": 11899,
+          "inStock": true
+        },
+        {
+          "variantId": "68216190697788",
+          "sku": "JM2697-0XL-BEI",
+          "color": "Beige",
+          "size": "XL",
+          "pricePkr": 11899,
+          "inStock": true
+        },
+        {
+          "variantId": "68216190730556",
+          "sku": "JM2697-2XL-BEI",
+          "color": "Beige",
+          "size": "XXL",
+          "pricePkr": 11899,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "68216190632252",
+      "inStock": true
+    },
+    {
+      "id": "look-05-p3",
+      "handle": "levis-mens-long-sleeve-relaxed-henley-black",
+      "lookId": "look-05",
+      "lookName": "Mountain Air",
+      "pinNumber": 3,
+      "role": "Base Layer",
+      "category": "Knitwear",
+      "brand": "Levi's (via AK Galleria)",
+      "retailer": "AK Galleria",
+      "title": "Levi's Men's Long-Sleeve Relaxed Henley",
+      "officialTitle": "Levi's",
+      "officialProductId": "7065701253249",
+      "officialUrl": "https://akgalleria.com/products/levis-mens-long-sleeve-relaxed-henley-black",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 6990,
+      "compareAtPricePkr": null,
+      "primaryColor": "Black",
+      "material": "Soft heavyweight cotton-knit jersey",
+      "fit": "Relaxed thermal layering fit",
+      "care": "Machine wash cold, tumble dry low",
+      "description": "Your go-to long-sleeve. With a relaxed silhouette and classic button-front, our Long-Sleeve Relaxed Henley balances comfort and style. Soft knit and easy proportions make it a staple in your wardrobe for any season.",
+      "image": "assets/products/levis-mens-long-sleeve-relaxed-henley-black.webp",
+      "imageFallback": "assets/products/levis-mens-long-sleeve-relaxed-henley-black.png",
+      "imageOriginal": "assets/products/originals/levis-mens-long-sleeve-relaxed-henley-black.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0569/4514/8033/files/c545ee5a167c30cc8945ec30d3db7f6e_663b4a80-97b4-4102-904a-fc15397262a5.jpg?v=1789875726",
+        "width": 1200,
+        "height": 1800
+      },
+      "variants": [
+        {
+          "variantId": "40911579316353",
+          "sku": "0088Q-0000XL",
+          "color": "Black",
+          "size": "XL",
+          "pricePkr": 6990,
+          "inStock": true
+        },
+        {
+          "variantId": "40911579414657",
+          "sku": "0088Q-0000M",
+          "color": "Black",
+          "size": "M",
+          "pricePkr": 6990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "40911579316353",
+      "inStock": true
+    },
+    {
+      "id": "look-05-p4",
+      "handle": "26fmt294-grn",
+      "lookId": "look-05",
+      "lookName": "Mountain Air",
+      "pinNumber": 4,
+      "role": "Utility Bottoms",
+      "category": "Trousers",
+      "brand": "Breakout",
+      "retailer": "Breakout",
+      "title": "Loose Fit Cargo Trouser",
+      "officialTitle": "LOOSE FIT CARGO TROUSER",
+      "officialProductId": "9493551022134",
+      "officialUrl": "https://breakout.com.pk/products/26fmt294-grn",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 7999,
+      "compareAtPricePkr": null,
+      "primaryColor": "Green",
+      "material": "100% Cotton twill",
+      "fit": "Loose utility cargo fit",
+      "care": "Machine wash cold inside out",
+      "description": "100% Cotton",
+      "image": "assets/products/26fmt294-grn.webp",
+      "imageFallback": "assets/products/26fmt294-grn.png",
+      "imageOriginal": "assets/products/originals/26fmt294-grn.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0202/5884/8822/files/26FMT294-GRN_1.jpg?v=1791798573",
+        "width": 1080,
+        "height": 1620
+      },
+      "variants": [
+        {
+          "variantId": "48054362439734",
+          "sku": "26FMT294-030-GRN",
+          "color": "Green",
+          "size": "30",
+          "pricePkr": 7999,
+          "inStock": true
+        },
+        {
+          "variantId": "48054362472502",
+          "sku": "26FMT294-032-GRN",
+          "color": "Green",
+          "size": "32",
+          "pricePkr": 7999,
+          "inStock": true
+        },
+        {
+          "variantId": "48054362505270",
+          "sku": "26FMT294-034-GRN",
+          "color": "Green",
+          "size": "34",
+          "pricePkr": 7999,
+          "inStock": true
+        },
+        {
+          "variantId": "48054362538038",
+          "sku": "26FMT294-036-GRN",
+          "color": "Green",
+          "size": "36",
+          "pricePkr": 7999,
+          "inStock": true
+        },
+        {
+          "variantId": "48054362570806",
+          "sku": "26FMT294-038-GRN",
+          "color": "Green",
+          "size": "38",
+          "pricePkr": 7999,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "48054362439734",
+      "inStock": true
+    },
+    {
+      "id": "look-06-p1",
+      "handle": "f0340-101",
+      "lookId": "look-06",
+      "lookName": "Everyday Winter",
+      "pinNumber": 1,
+      "role": "Outerwear",
+      "category": "Jackets",
+      "brand": "Outfitters",
+      "retailer": "Outfitters",
+      "title": "Suede Bomber Jacket",
+      "officialTitle": "Suede Bomber Jacket",
+      "officialProductId": "8611810050239",
+      "officialUrl": "https://outfitters.com.pk/products/f0340-101",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 16990,
+      "compareAtPricePkr": null,
+      "primaryColor": "Rust",
+      "material": "Faux-suede polyester shell with rib-knit collar & cuffs",
+      "fit": "Relaxed drop-shoulder bomber fit",
+      "care": "Machine wash up to 30°C gentle cycle, do not dry clean",
+      "description": "FIT: Relaxed Comfort all the way comfortably loose fit with drop shoulders that does not hug the body. Stands in the middle of an oversized and regular fit, making movement easy Composition & Care Machine wash up to 30C/86F, gentle cycle Do not bleach Iron up to 110C/230F Do not iron directly on prints/embroidery/embellishments Do not dry clean Do not tumble dry",
+      "image": "assets/products/f0340-101.webp",
+      "imageFallback": "assets/products/f0340-101.png",
+      "imageOriginal": "assets/products/originals/f0340-101.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0340101205.jpg?v=1793269410",
+        "width": 1920,
+        "height": 2879
+      },
+      "variants": [
+        {
+          "variantId": "46183054278847",
+          "sku": "F0340-101-205-50713409",
+          "color": "Rust",
+          "size": "S",
+          "pricePkr": 16990,
+          "inStock": true
+        },
+        {
+          "variantId": "46183054246079",
+          "sku": "F0340-101-205-50713410",
+          "color": "Rust",
+          "size": "M",
+          "pricePkr": 16990,
+          "inStock": true
+        },
+        {
+          "variantId": "46183054213311",
+          "sku": "F0340-101-205-50713411",
+          "color": "Rust",
+          "size": "L",
+          "pricePkr": 16990,
+          "inStock": true
+        },
+        {
+          "variantId": "46183054311615",
+          "sku": "F0340-101-205-50713412",
+          "color": "Rust",
+          "size": "XL",
+          "pricePkr": 16990,
+          "inStock": true
+        },
+        {
+          "variantId": "46183054409919",
+          "sku": "F0340-101-906-50713413",
+          "color": "Grey",
+          "size": "S",
+          "pricePkr": 16990,
+          "inStock": true
+        },
+        {
+          "variantId": "46183054377151",
+          "sku": "F0340-101-906-50713414",
+          "color": "Grey",
+          "size": "M",
+          "pricePkr": 16990,
+          "inStock": true
+        },
+        {
+          "variantId": "46183054344383",
+          "sku": "F0340-101-906-50713415",
+          "color": "Grey",
+          "size": "L",
+          "pricePkr": 16990,
+          "inStock": true
+        },
+        {
+          "variantId": "46183054442687",
+          "sku": "F0340-101-906-50713416",
+          "color": "Grey",
+          "size": "XL",
+          "pricePkr": 16990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "46183054278847",
+      "inStock": true
+    },
+    {
+      "id": "look-06-p2",
+      "handle": "polar-fleece-hoodie-hd2616",
+      "lookId": "look-06",
+      "lookName": "Everyday Winter",
+      "pinNumber": 2,
+      "role": "Mid Layer",
+      "category": "Hoodies",
+      "brand": "Cougar",
+      "retailer": "Cougar",
+      "title": "Polar Fleece Hoodie",
+      "officialTitle": "Polar Fleece Hoodie",
+      "officialProductId": "15443355631932",
+      "officialUrl": "https://www.cougar.com.pk/products/polar-fleece-hoodie-hd2616",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 6649,
+      "compareAtPricePkr": 9499,
+      "primaryColor": "Charcoal",
+      "material": "Brushed Polar Fleece",
+      "fit": "Regular relaxed hoodie fit",
+      "care": "Cold gentle wash, do not iron fleece pile",
+      "description": "Design Details: Hood, kangaroo pocket, ribbed cuffs and hem Style: Pullover Hoodie Fabric: Polar Fleece",
+      "image": "assets/products/polar-fleece-hoodie-hd2616.webp",
+      "imageFallback": "assets/products/polar-fleece-hoodie-hd2616.png",
+      "imageOriginal": "assets/products/originals/polar-fleece-hoodie-hd2616.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_2709copy.webp?v=1794907914",
+        "width": 1920,
+        "height": 2879
+      },
+      "variants": [
+        {
+          "variantId": "67945383526716",
+          "sku": "HD2616-00S-CHL",
+          "color": "Charcoal",
+          "size": "S",
+          "pricePkr": 6649,
+          "inStock": true
+        },
+        {
+          "variantId": "67945383559484",
+          "sku": "HD2616-00M-CHL",
+          "color": "Charcoal",
+          "size": "M",
+          "pricePkr": 6649,
+          "inStock": true
+        },
+        {
+          "variantId": "67945383592252",
+          "sku": "HD2616-00L-CHL",
+          "color": "Charcoal",
+          "size": "L",
+          "pricePkr": 6649,
+          "inStock": true
+        },
+        {
+          "variantId": "67945383625020",
+          "sku": "HD2616-0XL-CHL",
+          "color": "Charcoal",
+          "size": "XL",
+          "pricePkr": 6649,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "67945383526716",
+      "inStock": true
+    },
+    {
+      "id": "look-06-p3",
+      "handle": "levi-s-men-s-511-slim-jeans-med-indigo-worn-in",
+      "lookId": "look-06",
+      "lookName": "Everyday Winter",
+      "pinNumber": 3,
+      "role": "Denim",
+      "category": "Trousers",
+      "brand": "Levi's (via AK Galleria)",
+      "retailer": "AK Galleria",
+      "title": "Levi's Men's 511 Slim Jeans — Med Indigo",
+      "officialTitle": "Levi's",
+      "officialProductId": "7075235496065",
+      "officialUrl": "https://akgalleria.com/products/levi-s-men-s-511-slim-jeans-med-indigo-worn-in",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 9990,
+      "compareAtPricePkr": null,
+      "primaryColor": "Med Indigo - Worn In",
+      "material": "Cotton-blend stretch denim",
+      "fit": "511 Slim fit (narrow through seat & thigh)",
+      "care": "Machine wash cold inside out",
+      "description": "Think of this modern slim as not-so-skinny skinny jeans. (If you want the style, but not the feeling, this is a great alternative.) With a streamlined fit that's narrow through the seat and thigh, our 511™ Slim is perfectly calibrated to look good with everything-without looking like you're trying too hard.",
+      "image": "assets/products/levi-s-men-s-511-slim-jeans-med-indigo-worn-in.webp",
+      "imageFallback": "assets/products/levi-s-men-s-511-slim-jeans-med-indigo-worn-in.png",
+      "imageOriginal": "assets/products/originals/levi-s-men-s-511-slim-jeans-med-indigo-worn-in.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0569/4514/8033/files/1b63e9f4082192df1f4db61da2a47713.jpg?v=1791621159",
+        "width": 1200,
+        "height": 1800
+      },
+      "variants": [
+        {
+          "variantId": "40959027511425",
+          "sku": "04511-63233434",
+          "color": "Med Indigo - Worn In",
+          "size": "34/34",
+          "pricePkr": 9990,
+          "inStock": true
+        },
+        {
+          "variantId": "40959027544193",
+          "sku": "04511-63233632",
+          "color": "Med Indigo - Worn In",
+          "size": "36/32",
+          "pricePkr": 9990,
+          "inStock": true
+        },
+        {
+          "variantId": "40959027576961",
+          "sku": "04511-63233232",
+          "color": "Med Indigo - Worn In",
+          "size": "32/32",
+          "pricePkr": 9990,
+          "inStock": true
+        },
+        {
+          "variantId": "40959027609729",
+          "sku": "04511-63233430",
+          "color": "Med Indigo - Worn In",
+          "size": "34/30",
+          "pricePkr": 9990,
+          "inStock": true
+        },
+        {
+          "variantId": "40959027642497",
+          "sku": "04511-63233030",
+          "color": "Med Indigo - Worn In",
+          "size": "30/30",
+          "pricePkr": 9990,
+          "inStock": true
+        },
+        {
+          "variantId": "40959027675265",
+          "sku": "04511-63233032",
+          "color": "Med Indigo - Worn In",
+          "size": "30/32",
+          "pricePkr": 9990,
+          "inStock": true
+        },
+        {
+          "variantId": "40959027773569",
+          "sku": "04511-63233230",
+          "color": "Med Indigo - Worn In",
+          "size": "32/30",
+          "pricePkr": 9990,
+          "inStock": true
+        },
+        {
+          "variantId": "40959027871873",
+          "sku": "04511-63233428",
+          "color": "Med Indigo - Worn In",
+          "size": "34/28",
+          "pricePkr": 9990,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "40959027511425",
+      "inStock": true
+    },
+    {
+      "id": "look-06-p4",
+      "handle": "26fsh154-br2",
+      "lookId": "look-06",
+      "lookName": "Everyday Winter",
+      "pinNumber": 4,
+      "role": "Footwear",
+      "category": "Footwear",
+      "brand": "Breakout",
+      "retailer": "Breakout",
+      "title": "Lace-Up Trainer — Brown",
+      "officialTitle": "LACE-UP TRAINER",
+      "officialProductId": "9492774879286",
+      "officialUrl": "https://breakout.com.pk/products/26fsh154-br2",
+      "verifiedDate": "2026-12-02",
+      "pricePkr": 10999,
+      "compareAtPricePkr": null,
+      "primaryColor": "Brown",
+      "material": "100% Faux Leather upper with cushioned outsole",
+      "fit": "Standard European sizing",
+      "care": "Wipe clean with damp soft cloth",
+      "description": "100% Faux Leather",
+      "image": "assets/products/26fsh154-br2.webp",
+      "imageFallback": "assets/products/26fsh154-br2.png",
+      "imageOriginal": "assets/products/originals/26fsh154-br2.png",
+      "imageDisclaimer": "Editorial studio product visualization matching the official garment silhouette and colorway; official brand photo requires merchant media license.",
+      "officialReferenceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0202/5884/8822/files/26FSH154-BR2_1.jpg?v=1791784100",
+        "width": 2381,
+        "height": 3571
+      },
+      "variants": [
+        {
+          "variantId": "48053096349750",
+          "sku": "26FSH154-040-BR2",
+          "color": "Brown",
+          "size": "40",
+          "pricePkr": 10999,
+          "inStock": true
+        },
+        {
+          "variantId": "48053096382518",
+          "sku": "26FSH154-041-BR2",
+          "color": "Brown",
+          "size": "41",
+          "pricePkr": 10999,
+          "inStock": true
+        },
+        {
+          "variantId": "48053096415286",
+          "sku": "26FSH154-042-BR2",
+          "color": "Brown",
+          "size": "42",
+          "pricePkr": 10999,
+          "inStock": true
+        },
+        {
+          "variantId": "48053096448054",
+          "sku": "26FSH154-043-BR2",
+          "color": "Brown",
+          "size": "43",
+          "pricePkr": 10999,
+          "inStock": true
+        },
+        {
+          "variantId": "48053096480822",
+          "sku": "26FSH154-044-BR2",
+          "color": "Brown",
+          "size": "44",
+          "pricePkr": 10999,
+          "inStock": true
+        },
+        {
+          "variantId": "48053096513590",
+          "sku": "26FSH154-045-BR2",
+          "color": "Brown",
+          "size": "45",
+          "pricePkr": 10999,
+          "inStock": true
+        }
+      ],
+      "defaultVariantId": "48053096349750",
+      "inStock": true
+    }
+  ]
+}
